@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bright Smile Dental | Family Dentist in Dallas, Texas</title>
+  <meta name="description" content="Bright Smile Dental offers comprehensive family dentistry in Dallas, Texas. Experience gentle cleanings, whitening, braces, and more for a healthy, bright smile." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --ft-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Nunito Sans', ui-sans-serif, system-ui, sans-serif;
+      color: #1F1F1F;
+      background: #ffffff;
+      -webkit-font-smoothing: antialiased;
+    }
+    .ft-nav { transition: color .2s ease; }
+    .ft-nav:hover { color: #FF750B; }
+  </style>
+<style data-template-motion-css>
+[data-template-motion]{
+  --motion-fast:140ms;
+  --motion-base:220ms;
+  --motion-reveal:600ms;
+  --motion-slow:900ms;
+  --motion-ease:cubic-bezier(0.22,1,0.36,1);
+}
+/* Pre-paint guard: hide reveal content before the runtime tags it, so there is
+   no shown -> hidden flash. The runtime removes [data-motion-arm] once it takes
+   per-element control (and immediately under reduced motion). */
+[data-template-motion][data-motion-arm] :is(h1,h2,h3,p,blockquote,article,figure,img,ul,ol):not(nav *):not([data-parallax]){
+  opacity:0;
+}
+[data-template-motion][data-motion-active] [data-reveal][data-motion-ready="out"]{
+  opacity:0;
+  will-change:transform,opacity;
+}
+[data-template-motion] [data-reveal="up"][data-motion-ready="out"]{transform:translate3d(0,26px,0);}
+[data-template-motion] [data-reveal="left"][data-motion-ready="out"]{transform:translate3d(28px,0,0);}
+[data-template-motion] [data-reveal="right"][data-motion-ready="out"]{transform:translate3d(-28px,0,0);}
+[data-template-motion] [data-reveal="scale"][data-motion-ready="out"]{transform:scale(0.94);}
+[data-template-motion] [data-reveal][data-motion-ready="in"]{
+  opacity:1;
+  transform:none;
+  transition:opacity var(--motion-reveal) var(--motion-ease),
+             transform var(--motion-reveal) var(--motion-ease);
+  transition-delay:calc(var(--motion-index,0) * var(--motion-step,80ms));
+}
+[data-template-motion][data-motion-intensity="expressive"]{--motion-step:90ms;}
+[data-template-motion][data-motion-intensity="restrained"]{--motion-step:60ms;}
+[data-template-motion] [data-parallax]{will-change:transform;}
+[data-template-motion] details[open] > :not(summary){
+  animation:motion-faq var(--motion-base) var(--motion-ease);
+}
+@keyframes motion-faq{from{opacity:0;transform:translateY(-6px);}to{opacity:1;transform:none;}}
+@media (hover:hover) and (pointer:fine){
+  [data-template-motion] a[href],[data-template-motion] button{
+    transition:transform var(--motion-fast) var(--motion-ease),
+               opacity var(--motion-fast) var(--motion-ease),
+               box-shadow var(--motion-fast) var(--motion-ease),
+               background-color var(--motion-fast) var(--motion-ease),
+               color var(--motion-fast) var(--motion-ease),
+               border-color var(--motion-fast) var(--motion-ease);
+  }
+}
+[data-template-motion] a[href]:not(nav a):active,
+[data-template-motion] button:active{transform:scale(0.97);}
+@media (prefers-reduced-motion: reduce){
+  [data-template-motion][data-motion-arm] :is(h1,h2,h3,p,blockquote,article,figure,img,ul,ol){opacity:1 !important;}
+  [data-template-motion] [data-reveal]{opacity:1 !important;transform:none !important;transition:none !important;}
+  [data-template-motion] [data-parallax]{transform:none !important;}
+  [data-template-motion] details[open] > :not(summary){animation:none !important;}
+  [data-template-motion] a[href]:active,[data-template-motion] button:active{transform:none !important;}
+}
+</style>
+<noscript><style>[data-template-motion][data-motion-arm] :is(h1,h2,h3,p,blockquote,article,figure,img,ul,ol){opacity:1 !important;}</style></noscript>
+</head>
+<body id="ft-top" data-template-motion data-motion-active data-motion-arm data-motion-intensity="expressive" data-motion-parallax="on">
+
+<div class="px-4 py-2.5 text-center text-[13px] leading-snug text-white sm:text-sm" style="background:#CB4103">
+  <strong class="font-semibold" style="font-family:var(--ft-display)">Now booking next quarter.</strong>
+  Talk to BRIGHT SMILE DENTAL about your project schedule today.
+</div>
+
+<div class="border-b px-4 py-3.5 md:px-8" style="border-color:#E7E7E7">
+  <div class="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-x-8 gap-y-3">
+    <a href="#ft-top" class="flex items-center gap-3">
+      <span class="grid h-10 w-10 place-items-center text-sm font-bold text-white" style="background:#FF750B;font-family:var(--ft-display)">BS</span>
+      <span class="text-lg font-bold tracking-tight sm:text-xl" style="font-family:var(--ft-display)">BRIGHT SMILE DENTAL</span>
+    </a>
+    <div class="flex flex-wrap items-center gap-x-8 gap-y-2 text-sm">
+      <div>
+      <div class="text-xs uppercase tracking-wider" style="color:#888888">Email us</div>
+      <div class="font-semibold">brightdental@dental.dental</div>
+    </div>
+      <div>
+      <div class="text-xs uppercase tracking-wider" style="color:#888888">Call us</div>
+      <div class="font-semibold">555 123-456</div>
+    </div>
+      <div>
+      <div class="text-xs uppercase tracking-wider" style="color:#888888">Working hours</div>
+      <div class="font-semibold">Mon – Fri · 8am – 7pm</div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<div class="border-b px-4 md:px-8" style="border-color:#E7E7E7">
+  <div class="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-3 py-3">
+    <nav class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-semibold">
+      <a href="#ft-top" class="ft-nav" style="color:#4F4F4F">Home</a>
+      <a href="#ft-about" class="ft-nav" style="color:#4F4F4F">About Us</a>
+      <a href="#ft-services" class="ft-nav" style="color:#4F4F4F">Our Services</a>
+      <a href="#ft-projects" class="ft-nav" style="color:#4F4F4F">Projects</a>
+      <a href="#ft-articles" class="ft-nav" style="color:#4F4F4F">Insights</a>
+      <a href="#ft-contact" class="ft-nav" style="color:#4F4F4F">Contact Us</a>
+    </nav>
+    <a href="#ft-contact" class="shrink-0 px-5 py-3 text-sm font-semibold text-white" style="background:#FF750B;font-family:var(--ft-display)">Get a quote</a>
+  </div>
+</div>
+
+<section class="relative flex min-h-[520px] items-center bg-cover bg-center px-4 py-24 md:min-h-[640px] md:px-8" style="background-color:#131416;background-image:linear-gradient(90deg,rgba(0,0,0,0.82) 0%,rgba(0,0,0,0.55) 45%,rgba(0,0,0,0.15) 100%),url('https://images.pexels.com/photos/8260441/pexels-photo-8260441.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940')">
+  <div class="mx-auto w-full max-w-[1400px]">
+    <div class="max-w-2xl text-white">
+      <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em]" style="color:#FFB877;font-family:var(--ft-display)">
+  <span class="h-px w-6" style="background:currentColor"></span>Your Family's Brightest Smile
+</span>
+      <h1 class="mt-4 text-[2.5rem] font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-[4rem]" style="font-family:var(--ft-display)">Experience Gentle, Modern Dental Care in Dallas</h1>
+      <p class="mt-6 max-w-xl text-base leading-relaxed text-white/80 md:text-lg">From routine check-ups to advanced treatments, we ensure a comfortable and healthy experience for all ages.</p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a href="#ft-services" class="px-7 py-3.5 text-sm font-semibold text-white" style="background:#FF750B;font-family:var(--ft-display)">Schedule Your Visit</a>
+        <a href="#ft-projects" class="border border-white/70 px-7 py-3.5 text-sm font-semibold text-white" style="font-family:var(--ft-display)">See our work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="px-4 py-20 md:px-8 md:py-28">
+  <div class="mx-auto max-w-[1400px]">
+    <div class="max-w-3xl">
+      <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em]" style="color:#FF750B;font-family:var(--ft-display)">
+  <span class="h-px w-6" style="background:currentColor"></span>What we build
+</span>
+      <h2 class="mt-4 text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-[3.25rem]" style="font-family:var(--ft-display)">Why Choose Bright Smile Dental?</h2>
+    </div>
+    <div class="mt-12 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <div>
+        <span class="grid h-14 w-14 place-items-center border-2 text-lg font-bold" style="border-color:#FF750B;color:#FF750B;font-family:var(--ft-display)">01</span>
+        <h3 class="mt-5 text-xl font-semibold" style="font-family:var(--ft-display)">Experienced Dental Team</h3>
+        <p class="mt-3 leading-relaxed" style="color:#4F4F4F">Our skilled dentists provide compassionate, expert care for every patient.</p>
+      </div>
+      <div>
+        <span class="grid h-14 w-14 place-items-center border-2 text-lg font-bold" style="border-color:#FF750B;color:#FF750B;font-family:var(--ft-display)">02</span>
+        <h3 class="mt-5 text-xl font-semibold" style="font-family:var(--ft-display)">State-of-the-Art Technology</h3>
+        <p class="mt-3 leading-relaxed" style="color:#4F4F4F">Utilizing the latest tools for precise diagnostics and effective treatments.</p>
+      </div>
+      <div>
+        <span class="grid h-14 w-14 place-items-center border-2 text-lg font-bold" style="border-color:#FF750B;color:#FF750B;font-family:var(--ft-display)">03</span>
+        <h3 class="mt-5 text-xl font-semibold" style="font-family:var(--ft-display)">Family-Friendly Environment</h3>
+        <p class="mt-3 leading-relaxed" style="color:#4F4F4F">Creating a welcoming and stress-free space for all ages, especially kids.</p>
+      </div>
+      <div>
+        <span class="grid h-14 w-14 place-items-center border-2 text-lg font-bold" style="border-color:#FF750B;color:#FF750B;font-family:var(--ft-display)">04</span>
+        <h3 class="mt-5 text-xl font-semibold" style="font-family:var(--ft-display)">Personalized Treatment Plans</h3>
+        <p class="mt-3 leading-relaxed" style="color:#4F4F4F">Tailored solutions to meet your unique dental needs and goals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ft-about" class="px-4 py-20 md:px-8 md:py-28" style="background:#F7F7F7">
+  <div class="mx-auto max-w-[1400px]">
+    <div class="grid gap-10 lg:grid-cols-2 lg:gap-16">
+      <div>
+        <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em]" style="color:#FF750B;font-family:var(--ft-display)">
+  <span class="h-px w-6" style="background:currentColor"></span>About us
+</span>
+        <h2 class="mt-4 text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-[3.25rem]" style="font-family:var(--ft-display)">Your Trusted Dallas Dental Partner</h2>
+      </div>
+      <div class="flex flex-col justify-center">
+        <p class="text-base leading-relaxed md:text-lg" style="color:#4F4F4F">Bright Smile Dental is dedicated to providing exceptional family dentistry in Dallas, Texas. We combine expertise with a gentle touch for lasting oral health.</p>
+        <a href="#ft-services" class="mt-8 inline-flex w-fit px-7 py-3.5 text-sm font-semibold text-white" style="background:#FF750B;font-family:var(--ft-display)">What we do</a>
+      </div>
+    </div>
+    <img src="https://images.pexels.com/photos/3952124/pexels-photo-3952124.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="" class="mt-14 h-[260px] w-full object-cover sm:h-[380px] lg:h-[520px]" />
+    <div class="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="border-t-2 pt-5" style="border-color:#FF750B">
+        <div class="text-4xl font-bold lg:text-5xl" style="font-family:var(--ft-display)">25+</div>
+        <div class="mt-2 text-sm" style="color:#4F4F4F">Years of industry experience</div>
+      </div>
+      <div class="border-t-2 pt-5" style="border-color:#FF750B">
+        <div class="text-4xl font-bold lg:text-5xl" style="font-family:var(--ft-display)">100K+</div>
+        <div class="mt-2 text-sm" style="color:#4F4F4F">Units manufactured annually</div>
+      </div>
+      <div class="border-t-2 pt-5" style="border-color:#FF750B">
+        <div class="text-4xl font-bold lg:text-5xl" style="font-family:var(--ft-display)">15+</div>
+        <div class="mt-2 text-sm" style="color:#4F4F4F">Key industries served worldwide</div>
+      </div>
+      <div class="border-t-2 pt-5" style="border-color:#FF750B">
+        <div class="text-4xl font-bold lg:text-5xl" style="font-family:var(--ft-display)">90%</div>
+        <div class="mt-2 text-sm" style="color:#4F4F4F">On-time delivery rate</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ft-services" class="px-4 py-20 md:px-8 md:py-28">
+  <div class="mx-auto max-w-[1400px]">
+    <div class="mx-auto max-w-3xl text-center">
+      <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em]" style="color:#FF750B;font-family:var(--ft-display)">
+  <span class="h-px w-6" style="background:currentColor"></span>Our services
+</span>
+      <h2 class="mt-4 text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-[3.25rem]" style="font-family:var(--ft-display)">Our Comprehensive Dental Services</h2>
+      <p class="mt-5 text-base leading-relaxed" style="color:#4F4F4F">Offering a full range of services to keep your smile healthy and bright.</p>
+    </div>
+    <div class="mt-14 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+      <article class="flex flex-col border bg-white" style="border-color:#E7E7E7">
+        <div class="h-44 bg-cover bg-center" style="background-color:#FFF3E8;background-image:url('https://images.pexels.com/photos/6627570/pexels-photo-6627570.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940')"></div>
+        <div class="flex flex-1 flex-col p-6">
+          <h3 class="text-lg font-semibold" style="font-family:var(--ft-display)">Professional Teeth Whitening</h3>
+          <p class="mt-3 flex-1 text-sm leading-relaxed" style="color:#4F4F4F">Achieve a dazzling, confident smile with our safe and effective whitening.</p>
+          <span class="mt-6 text-sm font-semibold" style="color:#FF750B;font-family:var(--ft-display)">Learn more →</span>
+        </div>
+      </article>
+      <article class="flex flex-col border bg-white" style="border-color:#E7E7E7">
+        <div class="h-44 bg-cover bg-center" style="background-color:#FFF3E8;background-image:url('https://images.pexels.com/photos/31188653/pexels-photo-31188653.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940')"></div>
+        <div class="flex flex-1 flex-col p-6">
+          <h3 class="text-lg font-semibold" style="font-family:var(--ft-display)">Thorough Dental Scaling</h3>
+          <p class="mt-3 flex-1 text-sm leading-relaxed" style="color:#4F4F4F">Remove plaque and tartar for healthier gums and fresher breath.</p>
+          <span class="mt-6 text-sm font-semibold" style="color:#FF750B;font-family:var(--ft-display)">Learn more →</span>
+        </div>
+      </article>
+      <article class="flex flex-col border bg-white" style="border-color:#E7E7E7">
+        <div class="h-44 bg-cover bg-center" style="background-color:#FFF3E8;background-image:url('https://images.pexels.com/photos/6528861/pexels-photo-6528861.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940')"></div>
+        <div class="flex flex-1 flex-col p-6">
+          <h3 class="text-lg font-semibold" style="font-family:var(--ft-display)">Orthodontic Braces</h3>
+          <p class="mt-3 flex-1 text-sm leading-relaxed" style="color:#4F4F4F">Straighten your smile with modern, comfortable orthodontic solutions.</p>
+          <span class="mt-6 text-sm font-semibold" style="color:#FF750B;font-family:var(--ft-display)">Learn more →</span>
+        </div>
+      </article>
+      <article class="flex flex-col border bg-white" style="border-color:#E7E7E7">
+        <div class="h-44 bg-cover bg-center" style="background-color:#FFF3E8;background-image:url('https://images.pexels.com/photos/4687251/pexels-photo-4687251.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940')"></div>
+        <div class="flex flex-1 flex-col p-6">
+          <h3 class="text-lg font-semibold" style="font-family:var(--ft-display)">Routine Check-ups &amp; Cleaning</h3>
+          <p class="mt-3 flex-1 text-sm leading-relaxed" style="color:#4F4F4F">Preventative care is key to maintaining optimal oral health for life.</p>
+          <span class="mt-6 text-sm font-semibold" style="color:#FF750B;font-family:var(--ft-display)">Learn more →</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="border-y px-4 py-8 md:px-8" style="border-color:#E7E7E7;background:#F7F7F7">
+  <div class="mx-auto flex max-w-[1400px] flex-wrap items-center justify-center gap-x-12 gap-y-4">
+    <span class="text-xs font-semibold uppercase tracking-[0.2em]" style="color:#888888">Capabilities</span>
+    <span class="text-base font-bold uppercase tracking-tight sm:text-lg" style="font-family:var(--ft-display);color:#25282A66">Professional Teeth Whitening</span>
+    <span class="text-base font-bold uppercase tracking-tight sm:text-lg" style="font-family:var(--ft-display);color:#25282A66">Thorough Dental Scaling</span>
+    <span class="text-base font-bold uppercase tracking-tight sm:text-lg" style="font-family:var(--ft-display);color:#25282A66">Orthodontic Braces</span>
+    <span class="text-base font-bold uppercase tracking-tight sm:text-lg" style="font-family:var(--ft-display);color:#25282A66">Routine Check-ups &amp; Cleaning</span>
+  </div>
+</div>
+
+<section class="px-4 py-20 text-white md:px-8 md:py-28" style="background:#131416">
+  <div class="mx-auto grid max-w-[1400px] gap-12 lg:grid-cols-2 lg:gap-16">
+    <div>
+      <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em]" style="color:#FFB877;font-family:var(--ft-display)">
+  <span class="h-px w-6" style="background:currentColor"></span>Why choose us
+</span>
+      <h2 class="mt-4 text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-[3.25rem]" style="font-family:var(--ft-display)">Our Commitment to Your Comfort</h2>
+      <p class="mt-6 max-w-md leading-relaxed text-white/70">We prioritize a relaxed and positive experience for every visit.</p>
+      <a href="#ft-contact" class="mt-9 inline-flex border border-white/70 px-7 py-3.5 text-sm font-semibold" style="font-family:var(--ft-display)">Start a conversation</a>
+    </div>
+    <div class="space-y-4">
+      <div class="flex gap-5 border border-white/10 bg-white/[0.04] p-6">
+        <span class="grid h-12 w-12 shrink-0 place-items-center text-sm font-bold text-white" style="background:#FF750B;font-family:var(--ft-display)">01</span>
+        <div>
+          <h3 class="text-lg font-semibold" style="font-family:var(--ft-display)">Gentle Care Approach</h3>
+          <p class="mt-2 text-sm leading-relaxed text-white/70">Our team ensures every procedure is as pain-free and comfortable as possible.</p>
+        </div>
+      </div>
+      <div class="flex gap-5 border border-white/10 bg-white/[0.04] p-6">
+        <span class="grid h-12 w-12 shrink-0 place-items-center text-sm font-bold text-white" style="background:#FF750B;font-family:var(--ft-display)">02</span>
+        <div>
+          <h3 class="text-lg font-semibold" style="font-family:var(--ft-display)">Comfortable Environment</h3>
+          <p class="mt-2 text-sm leading-relaxed text-white/70">Relax in our modern, welcoming clinic designed with your comfort in mind.</p>
+        </div>
+      </div>
+      <div class="flex gap-5 border border-white/10 bg-white/[0.04] p-6">
+        <span class="grid h-12 w-12 shrink-0 place-items-center text-sm font-bold text-white" style="background:#FF750B;font-family:var(--ft-display)">03</span>
+        <div>
+          <h3 class="text-lg font-semibold" style="font-family:var(--ft-display)">Clear Communication</h3>
+          <p class="mt-2 text-sm leading-relaxed text-white/70">We explain treatments clearly, answering all your questions openly.</p>
+        </div>
+      </div>
+      <div class="flex gap-5 border border-white/10 bg-white/[0.04] p-6">
+        <span class="grid h-12 w-12 shrink-0 place-items-center text-sm font-bold text-white" style="background:#FF750B;font-family:var(--ft-display)">04</span>
+        <div>
+          <h3 class="text-lg font-semibold" style="font-family:var(--ft-display)">Flexible Scheduling</h3>
+          <p class="mt-2 text-sm leading-relaxed text-white/70">Easily book appointments that fit your busy family and work life.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="px-4 py-20 md:px-8 md:py-28">
+  <div class="mx-auto max-w-[1400px]">
+    <div class="max-w-3xl">
+      <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em]" style="color:#FF750B;font-family:var(--ft-display)">
+  <span class="h-px w-6" style="background:currentColor"></span>Testimonials
+</span>
+      <h2 class="mt-4 text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-[3.25rem]" style="font-family:var(--ft-display)">What Our Patients Say</h2>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3">
+      <blockquote class="flex flex-col border p-7" style="border-color:#E7E7E7;background:#F7F7F7">
+        <span class="text-5xl leading-none" style="color:#FF750B;font-family:var(--ft-display)" aria-hidden="true">&ldquo;</span>
+        <p class="mt-3 flex-1 leading-relaxed" style="color:#4F4F4F">Bright Smile Dental made my family's visit so easy and comfortable. Truly a trustworthy team!</p>
+        <footer class="mt-7 border-t pt-4" style="border-color:#E7E7E7">
+          <div class="font-semibold" style="font-family:var(--ft-display)">Sarah L.</div>
+          <div class="text-sm" style="color:#888888">Working Professional</div>
+        </footer>
+      </blockquote>
+      <blockquote class="flex flex-col border p-7" style="border-color:#E7E7E7;background:#F7F7F7">
+        <span class="text-5xl leading-none" style="color:#FF750B;font-family:var(--ft-display)" aria-hidden="true">&ldquo;</span>
+        <p class="mt-3 flex-1 leading-relaxed" style="color:#4F4F4F">My teeth whitening results are amazing! The staff is friendly and professional.</p>
+        <footer class="mt-7 border-t pt-4" style="border-color:#E7E7E7">
+          <div class="font-semibold" style="font-family:var(--ft-display)">Michael P.</div>
+          <div class="text-sm" style="color:#888888">Parent</div>
+        </footer>
+      </blockquote>
+      <blockquote class="flex flex-col border p-7" style="border-color:#E7E7E7;background:#F7F7F7">
+        <span class="text-5xl leading-none" style="color:#FF750B;font-family:var(--ft-display)" aria-hidden="true">&ldquo;</span>
+        <p class="mt-3 flex-1 leading-relaxed" style="color:#4F4F4F">Finally found a dentist in Dallas who truly cares. Excellent service and gentle care.</p>
+        <footer class="mt-7 border-t pt-4" style="border-color:#E7E7E7">
+          <div class="font-semibold" style="font-family:var(--ft-display)">Jessica R.</div>
+          <div class="text-sm" style="color:#888888">Dallas Resident</div>
+        </footer>
+      </blockquote>
+      <blockquote class="flex flex-col border p-7" style="border-color:#E7E7E7;background:#F7F7F7">
+        <span class="text-5xl leading-none" style="color:#FF750B;font-family:var(--ft-display)" aria-hidden="true">&ldquo;</span>
+        <p class="mt-3 flex-1 leading-relaxed" style="color:#4F4F4F">The best dental experience! From check-in to treatment, everything was seamless and pleasant.</p>
+        <footer class="mt-7 border-t pt-4" style="border-color:#E7E7E7">
+          <div class="font-semibold" style="font-family:var(--ft-display)">David K.</div>
+          <div class="text-sm" style="color:#888888">Family Patient</div>
+        </footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="ft-projects" class="relative bg-cover bg-center px-4 py-20 md:px-8 md:py-28" style="background-color:#25282A;background-image:linear-gradient(rgba(0,0,0,0.62),rgba(0,0,0,0.62)),url('https://images.pexels.com/photos/37458097/pexels-photo-37458097.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940')">
+  <div class="mx-auto max-w-[1400px] text-white">
+    <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em]" style="color:#FFB877;font-family:var(--ft-display)">
+  <span class="h-px w-6" style="background:currentColor"></span>Our projects
+</span>
+    <h2 class="mt-4 max-w-2xl text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-[3.25rem]" style="font-family:var(--ft-display)">Our Success Stories</h2>
+    <div class="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+      <article class="bg-black/45 p-7 backdrop-blur-sm">
+        <span class="inline-block px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white" style="background:#FF750B">Working Professional</span>
+        <h3 class="mt-5 text-xl font-semibold" style="font-family:var(--ft-display)">Brighter Smile Transformation</h3>
+        <p class="mt-3 text-sm leading-relaxed text-white/75">Patient achieved a significantly whiter smile and boosted confidence.</p>
+      </article>
+      <article class="bg-black/45 p-7 backdrop-blur-sm">
+        <span class="inline-block px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white" style="background:#FF750B">Parent</span>
+        <h3 class="mt-5 text-xl font-semibold" style="font-family:var(--ft-display)">Family Dental Health Journey</h3>
+        <p class="mt-3 text-sm leading-relaxed text-white/75">Helped a family maintain optimal oral health with regular preventative care.</p>
+      </article>
+      <article class="bg-black/45 p-7 backdrop-blur-sm">
+        <span class="inline-block px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white" style="background:#FF750B">Dallas Resident</span>
+        <h3 class="mt-5 text-xl font-semibold" style="font-family:var(--ft-display)">Comprehensive Oral Wellness</h3>
+        <p class="mt-3 text-sm leading-relaxed text-white/75">Developed a full treatment plan leading to excellent long-term dental health.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="px-4 py-20 md:px-8 md:py-28">
+  <div class="mx-auto max-w-[1400px]">
+    <div class="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
+      <div>
+        <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em]" style="color:#FF750B;font-family:var(--ft-display)">
+  <span class="h-px w-6" style="background:currentColor"></span>FAQs
+</span>
+        <h2 class="mt-4 text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-[3rem]" style="font-family:var(--ft-display)">Frequently Asked Questions</h2>
+      </div>
+      <div class="border-t" style="border-color:#E7E7E7">
+        <details open class="group border-b" style="border-color:#E7E7E7">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left text-base font-semibold sm:text-lg" style="font-family:var(--ft-display)">What services does Bright Smile Dental offer?<span class="shrink-0 text-2xl leading-none transition-transform group-open:rotate-45" style="color:#FF750B" aria-hidden="true">+</span></summary>
+          <p class="pb-5 pr-10 leading-relaxed" style="color:#4F4F4F">We offer comprehensive services including cleanings, whitening, scaling, braces, and more for all ages.</p>
+        </details>
+        <details  class="group border-b" style="border-color:#E7E7E7">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left text-base font-semibold sm:text-lg" style="font-family:var(--ft-display)">Do you accept new patients?<span class="shrink-0 text-2xl leading-none transition-transform group-open:rotate-45" style="color:#FF750B" aria-hidden="true">+</span></summary>
+          <p class="pb-5 pr-10 leading-relaxed" style="color:#4F4F4F">Yes, we are always welcoming new patients! Contact us to schedule your first appointment.</p>
+        </details>
+        <details  class="group border-b" style="border-color:#E7E7E7">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left text-base font-semibold sm:text-lg" style="font-family:var(--ft-display)">Is teeth whitening safe?<span class="shrink-0 text-2xl leading-none transition-transform group-open:rotate-45" style="color:#FF750B" aria-hidden="true">+</span></summary>
+          <p class="pb-5 pr-10 leading-relaxed" style="color:#4F4F4F">Yes, our professional teeth whitening treatments are safe and effective when performed by our experts.</p>
+        </details>
+        <details  class="group border-b" style="border-color:#E7E7E7">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left text-base font-semibold sm:text-lg" style="font-family:var(--ft-display)">How often should I get a dental check-up?<span class="shrink-0 text-2xl leading-none transition-transform group-open:rotate-45" style="color:#FF750B" aria-hidden="true">+</span></summary>
+          <p class="pb-5 pr-10 leading-relaxed" style="color:#4F4F4F">We recommend a dental check-up and cleaning every six months for optimal oral health.</p>
+        </details>
+        <details  class="group border-b" style="border-color:#E7E7E7">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left text-base font-semibold sm:text-lg" style="font-family:var(--ft-display)">Do you offer payment plans?<span class="shrink-0 text-2xl leading-none transition-transform group-open:rotate-45" style="color:#FF750B" aria-hidden="true">+</span></summary>
+          <p class="pb-5 pr-10 leading-relaxed" style="color:#4F4F4F">Yes, we offer various payment options and can discuss financing to fit your budget.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ft-articles" class="px-4 py-20 md:px-8 md:py-28" style="background:#F7F7F7">
+  <div class="mx-auto max-w-[1400px]">
+    <div class="max-w-3xl">
+      <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em]" style="color:#FF750B;font-family:var(--ft-display)">
+  <span class="h-px w-6" style="background:currentColor"></span>Insights
+</span>
+      <h2 class="mt-4 text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-[3.25rem]" style="font-family:var(--ft-display)">Our Modern Clinic Advantages</h2>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-3">
+      <article class="flex flex-col bg-white">
+        <div class="h-48 bg-cover bg-center" style="background-image:url('https://images.pexels.com/photos/7789678/pexels-photo-7789678.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940')"></div>
+        <div class="flex flex-1 flex-col border border-t-0 p-6" style="border-color:#E7E7E7">
+          <h3 class="text-lg font-semibold leading-snug" style="font-family:var(--ft-display)">Advanced Sterilization</h3>
+          <p class="mt-3 flex-1 text-sm leading-relaxed" style="color:#4F4F4F">Ensuring your safety with strict adherence to all hygiene protocols.</p>
+          <span class="mt-6 text-sm font-semibold" style="color:#FF750B;font-family:var(--ft-display)">Read article →</span>
+        </div>
+      </article>
+      <article class="flex flex-col bg-white">
+        <div class="h-48 bg-cover bg-center" style="background-image:url('https://images.pexels.com/photos/6501868/pexels-photo-6501868.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940')"></div>
+        <div class="flex flex-1 flex-col border border-t-0 p-6" style="border-color:#E7E7E7">
+          <h3 class="text-lg font-semibold leading-snug" style="font-family:var(--ft-display)">Digital X-Rays</h3>
+          <p class="mt-3 flex-1 text-sm leading-relaxed" style="color:#4F4F4F">Reduced radiation and instant imaging for faster, more accurate diagnoses.</p>
+          <span class="mt-6 text-sm font-semibold" style="color:#FF750B;font-family:var(--ft-display)">Read article →</span>
+        </div>
+      </article>
+      <article class="flex flex-col bg-white">
+        <div class="h-48 bg-cover bg-center" style="background-image:url('https://images.pexels.com/photos/4562895/pexels-photo-4562895.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940')"></div>
+        <div class="flex flex-1 flex-col border border-t-0 p-6" style="border-color:#E7E7E7">
+          <h3 class="text-lg font-semibold leading-snug" style="font-family:var(--ft-display)">Comfortable Waiting Area</h3>
+          <p class="mt-3 flex-1 text-sm leading-relaxed" style="color:#4F4F4F">Relax in our inviting space before your appointment.</p>
+          <span class="mt-6 text-sm font-semibold" style="color:#FF750B;font-family:var(--ft-display)">Read article →</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="ft-contact" class="px-4 py-20 text-center text-white md:px-8" style="background:#FF750B">
+  <div class="mx-auto max-w-3xl">
+    <h2 class="text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-[3.25rem]" style="font-family:var(--ft-display)">Ready for Your Brightest Smile?</h2>
+    <p class="mx-auto mt-5 max-w-xl text-white/90">Join the Bright Smile Dental family today. We look forward to welcoming you!</p>
+    <a href="mailto:brightdental@dental.dental" class="mt-9 inline-flex bg-white px-8 py-4 text-sm font-semibold" style="color:#CB4103;font-family:var(--ft-display)">Book Your Appointment</a>
+    <p class="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-1 text-sm text-white/90">
+      <a href="mailto:brightdental@dental.dental" class="underline-offset-4 hover:underline">brightdental@dental.dental</a>
+      <a href="tel:555 123-456" class="underline-offset-4 hover:underline">555 123-456</a>
+    </p>
+  </div>
+</section>
+
+<section class="px-4 py-16 md:px-8" style="background:#25282A">
+  <div class="mx-auto flex max-w-[1400px] flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+    <div class="max-w-lg text-white">
+      <h3 class="text-2xl font-bold tracking-tight" style="font-family:var(--ft-display)">Stay in the loop</h3>
+      <p class="mt-2 text-sm leading-relaxed text-white/65">Project updates, capability news, and practical guidance from the BRIGHT SMILE DENTAL team. No noise.</p>
+    </div>
+    <div class="flex w-full max-w-md gap-3">
+      <label class="sr-only" for="ft-newsletter">Email address</label>
+      <input id="ft-newsletter" type="email" placeholder="you@company.com" class="min-w-0 flex-1 border border-white/20 bg-white/5 px-4 py-3.5 text-sm text-white placeholder:text-white/40 focus:border-white/50 focus:outline-none" />
+      <button type="button" class="shrink-0 px-6 py-3.5 text-sm font-semibold text-white" style="background:#FF750B;font-family:var(--ft-display)">Subscribe</button>
+    </div>
+  </div>
+</section>
+
+<footer class="px-4 py-14 text-white md:px-8" style="background:#131416">
+  <div class="mx-auto max-w-[1400px]">
+    <div class="flex flex-wrap items-start justify-between gap-8">
+      <div class="max-w-sm">
+        <div class="flex items-center gap-3">
+          <span class="grid h-10 w-10 place-items-center text-sm font-bold text-white" style="background:#FF750B;font-family:var(--ft-display)">BS</span>
+          <span class="text-lg font-bold" style="font-family:var(--ft-display)">BRIGHT SMILE DENTAL</span>
+        </div>
+        <p class="mt-4 text-sm leading-relaxed text-white/60">Modern Dental Care for Your Entire Family in Dallas.</p>
+      </div>
+      <nav class="flex flex-wrap gap-x-8 gap-y-3 text-sm text-white/70">
+        <span>Services</span>
+        <span>About Us</span>
+        <span>Testimonials</span>
+        <span>Contact</span>
+        <span>Privacy Policy</span>
+      </nav>
+    </div>
+    <div class="mt-10 border-t border-white/10 pt-6 text-sm text-white/45">© 2026 BRIGHT SMILE DENTAL. All rights reserved.</div>
+  </div>
+</footer>
+<script>(function(){var run=function initTemplateMotion(scope) {
+    const doc = (scope && scope.querySelectorAll ? scope.ownerDocument || scope : document) || document;
+    const host = scope && scope.querySelectorAll ? scope : doc;
+    const reduce =  false && 0;
+    const cleanups = [];
+    const q = (sel)=>Array.prototype.slice.call(host.querySelectorAll(sel));
+    const inChrome = (el)=>!!el.closest("nav") || !!el.closest("[data-motion-skip]");
+    // The motion root carries `data-motion-arm`, which hides reveal content from
+    // the very first paint (no flash). Releasing it once we've taken per-element
+    // control — or immediately under reduced motion — makes the page visible.
+    const rootEl = host && host.matches && host.matches("[data-template-motion]") ? host : host.querySelector ? host.querySelector("[data-template-motion]") : doc.body;
+    const disarm = ()=>{
+        if (rootEl && rootEl.removeAttribute) rootEl.removeAttribute("data-motion-arm");
+    };
+    // ---- Reveal + stagger --------------------------------------------------
+    const REVEAL_SELECTOR = "h1,h2,h3,p,blockquote,article,figure,img,ul,ol,[data-reveal]";
+    const candidates = q(REVEAL_SELECTOR);
+    const candidateSet = new Set(candidates);
+    const units = [];
+    candidates.forEach((el)=>{
+        if (inChrome(el)) return;
+        // Parallax elements control their own transform; don't also reveal them.
+        if (el.hasAttribute("data-parallax")) return;
+        // Only reveal the OUTERMOST candidate so cards animate as one unit.
+        let p = el.parentElement;
+        let nested = false;
+        while(p && p !== host){
+            if (candidateSet.has(p)) {
+                nested = true;
+                break;
+            }
+            p = p.parentElement;
+        }
+        if (nested && !el.hasAttribute("data-reveal")) return;
+        units.push(el);
+    });
+    // Stagger index among siblings sharing a parent.
+    const seen = new Map();
+    units.forEach((el)=>{
+        const parent = el.parentElement || host;
+        const idx = seen.get(parent) || 0;
+        seen.set(parent, idx + 1);
+        if (!el.getAttribute("data-reveal")) el.setAttribute("data-reveal", "up");
+        el.style.setProperty("--motion-index", String(idx));
+    });
+    // Every unit starts hidden and reveals via IntersectionObserver: elements in
+    // the initial viewport animate in on load (staggered), the rest as they scroll
+    // into view. The pre-paint `data-motion-arm` guard means no flash. Under
+    // reduced motion (or without IO) we simply disarm and leave everything visible.
+    if (reduce || typeof IntersectionObserver === "undefined") {
+        disarm();
+    } else {
+        const io = new IntersectionObserver((entries)=>{
+            entries.forEach((entry)=>{
+                if (entry.isIntersecting) {
+                    entry.target.setAttribute("data-motion-ready", "in");
+                    io.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+        units.forEach((el)=>{
+            el.setAttribute("data-motion-ready", "out");
+            io.observe(el);
+        });
+        // Now that units own their visibility, release the broad pre-paint guard.
+        disarm();
+        // Safety net: reveal anything still hidden once the page is scrolled near the
+        // bottom, so elements in the final viewport can never stay stuck hidden.
+        const revealTail = ()=>{
+            const scrolled = window.innerHeight + window.scrollY;
+            const full = doc.documentElement.scrollHeight;
+            if (scrolled < full - 4) return;
+            units.forEach((el)=>{
+                if (el.getAttribute("data-motion-ready") !== "in") {
+                    el.setAttribute("data-motion-ready", "in");
+                    io.unobserve(el);
+                }
+            });
+        };
+        window.addEventListener("scroll", revealTail, {
+            passive: true
+        });
+        cleanups.push(()=>{
+            io.disconnect();
+            window.removeEventListener("scroll", revealTail);
+        });
+    }
+    // ---- Counters ----------------------------------------------------------
+    // Auto-detects short numeric stat values like "25+", "100K+", "98%", "500+".
+    const NUMERIC = /^[+]?\$?\d[\d.,]*\s*[kKmM]?[%+]?$/;
+    const counters = [];
+    q("h1,h2,h3,div,span,p").forEach((el)=>{
+        if (el.children.length !== 0) return;
+        if (el.closest("nav") || el.closest("footer") || el.closest("header")) return;
+        const raw = (el.textContent || "").trim();
+        if (!raw || raw.length > 7 || !NUMERIC.test(raw)) return;
+        if (el.hasAttribute("data-counter-done")) return;
+        counters.push(el);
+    });
+    const runCounter = (el)=>{
+        const raw = (el.textContent || "").trim();
+        const match = raw.match(/^([^\d]*)([\d.,]+)(.*)$/);
+        if (!match) return;
+        const prefix = match[1] || "";
+        const digits = match[2];
+        const suffix = match[3] || "";
+        const target = parseFloat(digits.replace(/,/g, ""));
+        if (!isFinite(target)) return;
+        const decimals = digits.includes(".") ? (digits.split(".")[1] || "").length : 0;
+        el.setAttribute("data-counter-done", "1");
+        if (reduce) return;
+        const durationMs = 1200;
+        const start = performance.now();
+        const tick = (now)=>{
+            const t = Math.min(1, (now - start) / durationMs);
+            const eased = 1 - Math.pow(1 - t, 3);
+            const value = (target * eased).toFixed(decimals);
+            el.textContent = prefix + value + suffix;
+            if (t < 1) requestAnimationFrame(tick);
+            else el.textContent = raw;
+        };
+        requestAnimationFrame(tick);
+    };
+    if (counters.length && typeof IntersectionObserver !== "undefined" && !reduce) {
+        const cio = new IntersectionObserver((entries)=>{
+            entries.forEach((entry)=>{
+                if (entry.isIntersecting) {
+                    runCounter(entry.target);
+                    cio.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.6
+        });
+        counters.forEach((el)=>cio.observe(el));
+        cleanups.push(()=>cio.disconnect());
+    }
+    // ---- Parallax ----------------------------------------------------------
+    const parallaxOn = host.getAttribute ? host.getAttribute("data-motion-parallax") !== "off" : true;
+    const parallaxEls = parallaxOn && !reduce ? q("[data-parallax]") : [];
+    if (parallaxEls.length) {
+        let ticking = false;
+        const apply = ()=>{
+            const vh = window.innerHeight || doc.documentElement.clientHeight;
+            parallaxEls.forEach((el)=>{
+                const factorAttr = parseFloat(el.getAttribute("data-parallax") || "");
+                const factor = isFinite(factorAttr) && factorAttr ? factorAttr : 0.08;
+                const rect = el.getBoundingClientRect();
+                const center = rect.top + rect.height / 2;
+                const offset = (center - vh / 2) * factor * -1;
+                // A gentle base scale hides the edges the translate would otherwise expose.
+                const clamped = Math.max(-20, Math.min(20, offset));
+                el.style.transform = "translate3d(0," + clamped.toFixed(1) + "px,0) scale(1.08)";
+            });
+            ticking = false;
+        };
+        const onScroll = ()=>{
+            if (ticking) return;
+            ticking = true;
+            requestAnimationFrame(apply);
+        };
+        apply();
+        window.addEventListener("scroll", onScroll, {
+            passive: true
+        });
+        window.addEventListener("resize", onScroll, {
+            passive: true
+        });
+        cleanups.push(()=>{
+            window.removeEventListener("scroll", onScroll);
+            window.removeEventListener("resize", onScroll);
+        });
+    }
+    return ()=>cleanups.forEach((fn)=>fn());
+};function boot(){try{run(document);}catch(e){}}if(document.readyState!=="loading"){boot();}else{document.addEventListener("DOMContentLoaded",boot);}})();</script>
+</body>
+</html>

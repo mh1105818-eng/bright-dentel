@@ -1,0 +1,507 @@
+{
+  "pages": [
+    {
+      "slug": "home",
+      "title": "BRIGHT SMILE DENTAL",
+      "sections": [
+        {
+          "id": "hero_1",
+          "type": "hero",
+          "variant": "hero-background-image",
+          "componentName": "HeroBackgroundImage",
+          "props": {
+            "eyebrow": "Your Family's Brightest Smile",
+            "headline": "Experience Gentle, Modern Dental Care in Dallas",
+            "subheadline": "From routine check-ups to advanced treatments, we ensure a comfortable and healthy experience for all ages.",
+            "ctaPrimary": "Schedule Your Visit",
+            "image": {
+              "provider": "pexels",
+              "providerImageId": "8260441",
+              "url": "https://images.pexels.com/photos/8260441/pexels-photo-8260441.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "photographer": ". MM Dental .",
+              "attributionRequired": false,
+              "licenseInfo": "Pexels License",
+              "altText": "BRIGHT SMILE DENTAL — hero"
+            },
+            "itemImages": [],
+            "logo": {
+              "initials": "BS",
+              "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgNDgiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQlJJR0hUIFNNSUxFIERFTlRBTCBsb2dvIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGOTczMTYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRjk3MzE2IiBzdG9wLW9wYWNpdHk9IjAuNzUiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjAiIHk9IjQiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjEwIiBmaWxsPSJ1cmwoI2cpIi8+CiAgPHRleHQgeD0iMjAiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiPkJTPC90ZXh0PgogIDx0ZXh0IHg9IjUyIiB5PSIzMCIgZmlsbD0iI0Y5NzMxNiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIj5CUklHSFQgU01JTEUgREVOVEFMPC90ZXh0Pgo8L3N2Zz4=",
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 48\" role=\"img\" aria-label=\"BRIGHT SMILE DENTAL logo\">\n  <defs>\n    <linearGradient id=\"g\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\">\n      <stop offset=\"0%\" stop-color=\"#F97316\"/>\n      <stop offset=\"100%\" stop-color=\"#F97316\" stop-opacity=\"0.75\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"4\" width=\"40\" height=\"40\" rx=\"10\" fill=\"url(#g)\"/>\n  <text x=\"20\" y=\"30\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"system-ui,sans-serif\" font-size=\"16\" font-weight=\"700\">BS</text>\n  <text x=\"52\" y=\"30\" fill=\"#F97316\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\">BRIGHT SMILE DENTAL</text>\n</svg>"
+            },
+            "businessName": "BRIGHT SMILE DENTAL"
+          }
+        },
+        {
+          "id": "features_2",
+          "type": "features",
+          "variant": "features-grid",
+          "componentName": "FeaturesGrid",
+          "props": {
+            "heading": "Why Choose Bright Smile Dental?",
+            "subheading": "Dedicated to your oral health with a focus on comfort and advanced care.",
+            "itemTitles": [
+              "Experienced Dental Team",
+              "State-of-the-Art Technology",
+              "Family-Friendly Environment",
+              "Personalized Treatment Plans"
+            ],
+            "itemBodies": [
+              "Our skilled dentists provide compassionate, expert care for every patient.",
+              "Utilizing the latest tools for precise diagnostics and effective treatments.",
+              "Creating a welcoming and stress-free space for all ages, especially kids.",
+              "Tailored solutions to meet your unique dental needs and goals."
+            ],
+            "image": null,
+            "itemImages": [
+              {
+                "provider": "pexels",
+                "providerImageId": "10711075",
+                "url": "https://images.pexels.com/photos/10711075/pexels-photo-10711075.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Bilal Izaddin",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Experienced Dental Team — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "7789651",
+                "url": "https://images.pexels.com/photos/7789651/pexels-photo-7789651.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Ivan Babydov",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "State-of-the-Art Technology — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "6627703",
+                "url": "https://images.pexels.com/photos/6627703/pexels-photo-6627703.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "https://kaboompics.com/",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Family-Friendly Environment — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "6627703",
+                "url": "https://images.pexels.com/photos/6627703/pexels-photo-6627703.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "https://kaboompics.com/",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Personalized Treatment Plans — BRIGHT SMILE DENTAL"
+              }
+            ]
+          }
+        },
+        {
+          "id": "about_3",
+          "type": "about",
+          "variant": "about-with-image",
+          "componentName": "AboutWithImage",
+          "props": {
+            "heading": "Your Trusted Dallas Dental Partner",
+            "body": "Bright Smile Dental is dedicated to providing exceptional family dentistry in Dallas, Texas. We combine expertise with a gentle touch for lasting oral health.",
+            "image": {
+              "provider": "pexels",
+              "providerImageId": "3952124",
+              "url": "https://images.pexels.com/photos/3952124/pexels-photo-3952124.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "photographer": "Andrea Piacquadio",
+              "attributionRequired": false,
+              "licenseInfo": "Pexels License",
+              "altText": "BRIGHT SMILE DENTAL — about"
+            },
+            "itemImages": []
+          }
+        },
+        {
+          "id": "services_4",
+          "type": "services",
+          "variant": "services-cards",
+          "componentName": "ServicesCards",
+          "props": {
+            "heading": "Our Comprehensive Dental Services",
+            "subheading": "Offering a full range of services to keep your smile healthy and bright.",
+            "itemTitles": [
+              "Professional Teeth Whitening",
+              "Thorough Dental Scaling",
+              "Orthodontic Braces",
+              "Routine Check-ups & Cleaning"
+            ],
+            "itemBodies": [
+              "Achieve a dazzling, confident smile with our safe and effective whitening.",
+              "Remove plaque and tartar for healthier gums and fresher breath.",
+              "Straighten your smile with modern, comfortable orthodontic solutions.",
+              "Preventative care is key to maintaining optimal oral health for life."
+            ],
+            "image": null,
+            "itemImages": [
+              {
+                "provider": "pexels",
+                "providerImageId": "6627570",
+                "url": "https://images.pexels.com/photos/6627570/pexels-photo-6627570.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "https://kaboompics.com/",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Professional Teeth Whitening — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "31188653",
+                "url": "https://images.pexels.com/photos/31188653/pexels-photo-31188653.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Đậu Photograph",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Thorough Dental Scaling — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "6528861",
+                "url": "https://images.pexels.com/photos/6528861/pexels-photo-6528861.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "cottonbro studio",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Orthodontic Braces — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "4687251",
+                "url": "https://images.pexels.com/photos/4687251/pexels-photo-4687251.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Polina Zimmerman",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Routine Check-ups & Cleaning — BRIGHT SMILE DENTAL"
+              }
+            ]
+          }
+        },
+        {
+          "id": "features_5",
+          "type": "features",
+          "variant": "features-grid",
+          "componentName": "FeaturesGrid",
+          "props": {
+            "heading": "Our Commitment to Your Comfort",
+            "subheading": "We prioritize a relaxed and positive experience for every visit.",
+            "itemTitles": [
+              "Gentle Care Approach",
+              "Comfortable Environment",
+              "Clear Communication",
+              "Flexible Scheduling"
+            ],
+            "itemBodies": [
+              "Our team ensures every procedure is as pain-free and comfortable as possible.",
+              "Relax in our modern, welcoming clinic designed with your comfort in mind.",
+              "We explain treatments clearly, answering all your questions openly.",
+              "Easily book appointments that fit your busy family and work life."
+            ],
+            "image": null,
+            "itemImages": [
+              {
+                "provider": "pexels",
+                "providerImageId": "6627703",
+                "url": "https://images.pexels.com/photos/6627703/pexels-photo-6627703.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "https://kaboompics.com/",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Gentle Care Approach — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "532786",
+                "url": "https://images.pexels.com/photos/532786/pexels-photo-532786.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Fitusm Assefa",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Comfortable Environment — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "6627703",
+                "url": "https://images.pexels.com/photos/6627703/pexels-photo-6627703.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "https://kaboompics.com/",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Clear Communication — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "6812436",
+                "url": "https://images.pexels.com/photos/6812436/pexels-photo-6812436.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Pavel Danilyuk",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Flexible Scheduling — BRIGHT SMILE DENTAL"
+              }
+            ]
+          }
+        },
+        {
+          "id": "testimonials_6",
+          "type": "testimonials",
+          "variant": "testimonials-grid",
+          "componentName": "TestimonialsGrid",
+          "props": {
+            "heading": "What Our Patients Say",
+            "quotes": [
+              "Bright Smile Dental made my family's visit so easy and comfortable. Truly a trustworthy team!",
+              "My teeth whitening results are amazing! The staff is friendly and professional.",
+              "Finally found a dentist in Dallas who truly cares. Excellent service and gentle care.",
+              "The best dental experience! From check-in to treatment, everything was seamless and pleasant."
+            ],
+            "authors": [
+              "Sarah L.",
+              "Michael P.",
+              "Jessica R.",
+              "David K."
+            ],
+            "roles": [
+              "Working Professional",
+              "Parent",
+              "Dallas Resident",
+              "Family Patient"
+            ],
+            "image": {
+              "provider": "pexels",
+              "providerImageId": "14052564",
+              "url": "https://images.pexels.com/photos/14052564/pexels-photo-14052564.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+              "photographer": "Marco Dental Tourism Stomatolog  Beograd",
+              "attributionRequired": false,
+              "licenseInfo": "Pexels License",
+              "altText": "BRIGHT SMILE DENTAL — testimonials"
+            },
+            "itemImages": []
+          }
+        },
+        {
+          "id": "portfolio_7",
+          "type": "portfolio",
+          "variant": "portfolio-case-studies",
+          "componentName": "PortfolioCaseStudies",
+          "props": {
+            "heading": "Our Success Stories",
+            "subheading": "See how we've helped our patients achieve healthier, brighter smiles.",
+            "itemTitles": [
+              "Brighter Smile Transformation",
+              "Family Dental Health Journey",
+              "Comprehensive Oral Wellness"
+            ],
+            "itemBodies": [
+              "Patient achieved a significantly whiter smile and boosted confidence.",
+              "Helped a family maintain optimal oral health with regular preventative care.",
+              "Developed a full treatment plan leading to excellent long-term dental health."
+            ],
+            "authors": [
+              "Dr. Emily Chen",
+              "Dr. Robert Lee",
+              "Dr. Sarah Kim"
+            ],
+            "roles": [
+              "Lead Dentist",
+              "Orthodontic Specialist",
+              "Family Dentistry Expert"
+            ],
+            "metrics": [
+              "8 shades whiter in 1 session",
+              "10+ years of healthy smiles",
+              "98% patient satisfaction rate"
+            ],
+            "image": null,
+            "itemImages": [
+              {
+                "provider": "pexels",
+                "providerImageId": "37458097",
+                "url": "https://images.pexels.com/photos/37458097/pexels-photo-37458097.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Emily Gaibor",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Brighter Smile Transformation — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "19976568",
+                "url": "https://images.pexels.com/photos/19976568/pexels-photo-19976568.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Arda Kaykısız",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Family Dental Health Journey — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "7422520",
+                "url": "https://images.pexels.com/photos/7422520/pexels-photo-7422520.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Emeric Kalil",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Comprehensive Oral Wellness — BRIGHT SMILE DENTAL"
+              }
+            ]
+          }
+        },
+        {
+          "id": "faq_8",
+          "type": "faq",
+          "variant": "faq-accordion",
+          "componentName": "FaqAccordion",
+          "props": {
+            "heading": "Frequently Asked Questions",
+            "questions": [
+              "What services does Bright Smile Dental offer?",
+              "Do you accept new patients?",
+              "Is teeth whitening safe?",
+              "How often should I get a dental check-up?",
+              "Do you offer payment plans?"
+            ],
+            "answers": [
+              "We offer comprehensive services including cleanings, whitening, scaling, braces, and more for all ages.",
+              "Yes, we are always welcoming new patients! Contact us to schedule your first appointment.",
+              "Yes, our professional teeth whitening treatments are safe and effective when performed by our experts.",
+              "We recommend a dental check-up and cleaning every six months for optimal oral health.",
+              "Yes, we offer various payment options and can discuss financing to fit your budget."
+            ],
+            "image": null,
+            "itemImages": []
+          }
+        },
+        {
+          "id": "features_9",
+          "type": "features",
+          "variant": "features-grid",
+          "componentName": "FeaturesGrid",
+          "props": {
+            "heading": "Our Modern Clinic Advantages",
+            "subheading": "Designed for efficiency, comfort, and the highest standards of care.",
+            "itemTitles": [
+              "Advanced Sterilization",
+              "Digital X-Rays",
+              "Comfortable Waiting Area",
+              "Convenient Location"
+            ],
+            "itemBodies": [
+              "Ensuring your safety with strict adherence to all hygiene protocols.",
+              "Reduced radiation and instant imaging for faster, more accurate diagnoses.",
+              "Relax in our inviting space before your appointment.",
+              "Easily accessible in Dallas, Texas with ample parking."
+            ],
+            "image": null,
+            "itemImages": [
+              {
+                "provider": "pexels",
+                "providerImageId": "7789678",
+                "url": "https://images.pexels.com/photos/7789678/pexels-photo-7789678.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Ivan Babydov",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Advanced Sterilization — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "6501868",
+                "url": "https://images.pexels.com/photos/6501868/pexels-photo-6501868.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "cottonbro studio",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Digital X-Rays — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "4562895",
+                "url": "https://images.pexels.com/photos/4562895/pexels-photo-4562895.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Engin Akyurt",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Comfortable Waiting Area — BRIGHT SMILE DENTAL"
+              },
+              {
+                "provider": "pexels",
+                "providerImageId": "305567",
+                "url": "https://images.pexels.com/photos/305567/pexels-photo-305567.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+                "photographer": "Daniel Frank",
+                "attributionRequired": false,
+                "licenseInfo": "Pexels License",
+                "altText": "Convenient Location — BRIGHT SMILE DENTAL"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cta_10",
+          "type": "cta",
+          "variant": "cta-banner",
+          "componentName": "CtaBanner",
+          "props": {
+            "headline": "Ready for Your Brightest Smile?",
+            "subheadline": "Join the Bright Smile Dental family today. We look forward to welcoming you!",
+            "ctaPrimary": "Book Your Appointment",
+            "image": null,
+            "itemImages": []
+          }
+        },
+        {
+          "id": "footer_11",
+          "type": "footer",
+          "variant": "footer-simple",
+          "componentName": "FooterSimple",
+          "props": {
+            "businessName": "BRIGHT SMILE DENTAL",
+            "tagline": "Modern Dental Care for Your Entire Family in Dallas.",
+            "linkLabels": [
+              "Services",
+              "About Us",
+              "Testimonials",
+              "Contact",
+              "Privacy Policy"
+            ],
+            "image": null,
+            "itemImages": [],
+            "logo": {
+              "initials": "BS",
+              "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgNDgiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQlJJR0hUIFNNSUxFIERFTlRBTCBsb2dvIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGOTczMTYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRjk3MzE2IiBzdG9wLW9wYWNpdHk9IjAuNzUiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjAiIHk9IjQiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjEwIiBmaWxsPSJ1cmwoI2cpIi8+CiAgPHRleHQgeD0iMjAiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiPkJTPC90ZXh0PgogIDx0ZXh0IHg9IjUyIiB5PSIzMCIgZmlsbD0iI0Y5NzMxNiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIj5CUklHSFQgU01JTEUgREVOVEFMPC90ZXh0Pgo8L3N2Zz4=",
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 48\" role=\"img\" aria-label=\"BRIGHT SMILE DENTAL logo\">\n  <defs>\n    <linearGradient id=\"g\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\">\n      <stop offset=\"0%\" stop-color=\"#F97316\"/>\n      <stop offset=\"100%\" stop-color=\"#F97316\" stop-opacity=\"0.75\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"4\" width=\"40\" height=\"40\" rx=\"10\" fill=\"url(#g)\"/>\n  <text x=\"20\" y=\"30\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"system-ui,sans-serif\" font-size=\"16\" font-weight=\"700\">BS</text>\n  <text x=\"52\" y=\"30\" fill=\"#F97316\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\">BRIGHT SMILE DENTAL</text>\n</svg>"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "theme": {
+    "colors": {
+      "primary": "#F97316",
+      "secondary": "#FFF3E9",
+      "accent": "#EF4444",
+      "background": "#FFFBF7",
+      "foreground": "#2A160A"
+    },
+    "radius": "1rem",
+    "fontStyle": "bold sans-serif",
+    "logo": {
+      "initials": "BS",
+      "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgNDgiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQlJJR0hUIFNNSUxFIERFTlRBTCBsb2dvIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGOTczMTYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRjk3MzE2IiBzdG9wLW9wYWNpdHk9IjAuNzUiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjAiIHk9IjQiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjEwIiBmaWxsPSJ1cmwoI2cpIi8+CiAgPHRleHQgeD0iMjAiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiPkJTPC90ZXh0PgogIDx0ZXh0IHg9IjUyIiB5PSIzMCIgZmlsbD0iI0Y5NzMxNiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIj5CUklHSFQgU01JTEUgREVOVEFMPC90ZXh0Pgo8L3N2Zz4=",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 48\" role=\"img\" aria-label=\"BRIGHT SMILE DENTAL logo\">\n  <defs>\n    <linearGradient id=\"g\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\">\n      <stop offset=\"0%\" stop-color=\"#F97316\"/>\n      <stop offset=\"100%\" stop-color=\"#F97316\" stop-opacity=\"0.75\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"4\" width=\"40\" height=\"40\" rx=\"10\" fill=\"url(#g)\"/>\n  <text x=\"20\" y=\"30\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"system-ui,sans-serif\" font-size=\"16\" font-weight=\"700\">BS</text>\n  <text x=\"52\" y=\"30\" fill=\"#F97316\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\">BRIGHT SMILE DENTAL</text>\n</svg>"
+    }
+  },
+  "seo": {
+    "title": "Bright Smile Dental | Family Dentist in Dallas, Texas",
+    "description": "Bright Smile Dental offers comprehensive family dentistry in Dallas, Texas. Experience gentle cleanings, whitening, braces, and more for a healthy, bright smile.",
+    "keywords": [
+      "dentist Dallas",
+      "family dentist",
+      "teeth whitening Dallas",
+      "dental cleaning",
+      "braces Dallas",
+      "Bright Smile Dental"
+    ]
+  },
+  "logo": {
+    "initials": "BS",
+    "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgNDgiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQlJJR0hUIFNNSUxFIERFTlRBTCBsb2dvIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGOTczMTYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRjk3MzE2IiBzdG9wLW9wYWNpdHk9IjAuNzUiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjAiIHk9IjQiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjEwIiBmaWxsPSJ1cmwoI2cpIi8+CiAgPHRleHQgeD0iMjAiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiPkJTPC90ZXh0PgogIDx0ZXh0IHg9IjUyIiB5PSIzMCIgZmlsbD0iI0Y5NzMxNiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIj5CUklHSFQgU01JTEUgREVOVEFMPC90ZXh0Pgo8L3N2Zz4=",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 48\" role=\"img\" aria-label=\"BRIGHT SMILE DENTAL logo\">\n  <defs>\n    <linearGradient id=\"g\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\">\n      <stop offset=\"0%\" stop-color=\"#F97316\"/>\n      <stop offset=\"100%\" stop-color=\"#F97316\" stop-opacity=\"0.75\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"4\" width=\"40\" height=\"40\" rx=\"10\" fill=\"url(#g)\"/>\n  <text x=\"20\" y=\"30\" text-anchor=\"middle\" fill=\"#ffffff\" font-family=\"system-ui,sans-serif\" font-size=\"16\" font-weight=\"700\">BS</text>\n  <text x=\"52\" y=\"30\" fill=\"#F97316\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"700\">BRIGHT SMILE DENTAL</text>\n</svg>"
+  },
+  "businessName": "BRIGHT SMILE DENTAL",
+  "contact": {
+    "email": "brightdental@dental.dental",
+    "phone": "555 123-456",
+    "address": "Dallas , Texas"
+  },
+  "renderer": "forgetech",
+  "templateSlug": "forgetech"
+}
